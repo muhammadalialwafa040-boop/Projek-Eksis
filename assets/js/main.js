@@ -7,7 +7,7 @@ const SUPABASE_CONFIG = {
 const isSupabaseConfigured = () => {
     return (
         SUPABASE_CONFIG.url.startsWith("https://") &&
-        !SUPABASE_CONFIG.url.includes("xyzcompany") &&
+        SUPABASE_CONFIG.url.includes("xyzcompany") &&
         SUPABASE_CONFIG.anonKey.length > 20
     );
 };
